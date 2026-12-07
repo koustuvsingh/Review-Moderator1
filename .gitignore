@@ -1,0 +1,4 @@
+target/
+*.log
+approved.txt
+.env
