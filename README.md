@@ -1,22 +1,18 @@
-# Review Moderator
+# E-Commerce Review Moderator
 
-An AI-Based Review Moderation System built using Java, Google Gemini API, and MySQL.
+Java console app that reads a batch of product reviews, uses the Google Gemini API
+to classify each one as SAFE, SPAM or TOXIC, and writes flagged reviews to `quarantine.log`.
+Safe reviews go to `approved.txt`.
 
-## Features
-- Classifies customer reviews as SAFE, SPAM, or TOXIC.
-- Uses Google Gemini API for AI-based classification.
-- Processes reviews using multiple threads.
-- Stores moderation results in MySQL.
-- Saves flagged reviews in quarantine.log.
-- Saves safe reviews in approved.txt.
+## Tech
+Java 25 · Maven · Gson · Java HttpClient · Gemini API (gemini-3.5-flash-lite)
 
-## Technologies Used
-- Java 26
-- Maven
-- Google Gemini API
-- MySQL
-- JDBC
-- Gson
+## How to run
+1. Get a Gemini API key from https://aistudio.google.com
+2. Set it as an environment variable named `LLM_API_KEY`
+3. Open the project in NetBeans and press F6
+4. Results: `quarantine.log` (flagged) and `approved.txt` (safe)
 
-## Project Description
-This project automatically analyzes customer reviews and identifies potentially harmful or spam content using AI.
+
+
+Guide: Prof. Santosh Ananda, Associate Professor

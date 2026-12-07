@@ -1,4 +1,14 @@
+
+# Build output
 target/
-*.log
+
+# NetBeans personal settings (may contain your API key)
+nbactions.xml
+nb-configuration.xml
+
+# Output files created by the app
+quarantine.log
 approved.txt
+
+# Secrets
 .env
